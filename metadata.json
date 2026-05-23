@@ -1,0 +1,6 @@
+{
+  "name": "Research Assistant & Econometrician",
+  "description": "An autonomous research companion to search, analyze, and synthesize academic literature with rigorous econometric and statistical tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
